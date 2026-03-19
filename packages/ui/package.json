@@ -40,6 +40,6 @@
     "react-native-safe-area-context": "^5.0.0",
     "react-native-svg": "^15.0.0",
     "lucide-react-native": "^0.500.0",
-    "typescript": "~5.8.0"
+    "typescript": "~5.9.3"
   }
 }
