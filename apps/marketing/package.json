@@ -1,0 +1,35 @@
+{
+  "name": "@repo/marketing",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --port 3000",
+    "build": "next build",
+    "start": "next start",
+    "check-types": "tsc --noEmit",
+    "lint": "biome check .",
+    "lint:fix": "biome check --write .",
+    "clean": "rm -rf .next .turbo"
+  },
+  "dependencies": {
+    "@mdx-js/loader": "^3.1.0",
+    "@mdx-js/react": "^3.1.0",
+    "@next/mdx": "^15.0.0",
+    "@repo/types": "workspace:*",
+    "@repo/utils": "workspace:*",
+    "next": "^15.0.0",
+    "react": "~19.1.0",
+    "react-dom": "~19.1.0",
+    "remark-gfm": "^4.0.0"
+  },
+  "devDependencies": {
+    "@repo/config": "workspace:*",
+    "@tailwindcss/postcss": "^4.0.0",
+    "@types/mdx": "^2.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "postcss": "^8.0.0",
+    "tailwindcss": "^4.0.0",
+    "typescript": "~5.8.0"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "extends": "@repo/config/tsconfig/react-native.json",
+  "compilerOptions": {
+    "outDir": "./dist"
+  },
+  "include": ["src", "nativewind-env.d.ts"]
+}

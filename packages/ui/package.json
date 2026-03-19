@@ -1,0 +1,45 @@
+{
+  "name": "@repo/ui",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./primitives": "./src/primitives/index.ts",
+    "./layout": "./src/layout/index.ts",
+    "./feedback": "./src/feedback/index.ts",
+    "./icons": "./src/icons/index.ts"
+  },
+  "scripts": {
+    "check-types": "tsc --noEmit",
+    "lint": "biome check .",
+    "lint:fix": "biome check --write .",
+    "clean": "rm -rf dist .turbo"
+  },
+  "dependencies": {
+    "class-variance-authority": "^0.7.0",
+    "@repo/utils": "workspace:*",
+    "@repo/animations": "workspace:*"
+  },
+  "peerDependencies": {
+    "react": ">=19.0.0",
+    "react-native": ">=0.76.0",
+    "nativewind": "^4.0.0",
+    "react-native-reanimated": "^3.0.0",
+    "react-native-safe-area-context": "^5.0.0",
+    "lucide-react-native": ">=0.400.0",
+    "react-native-svg": ">=15.0.0"
+  },
+  "devDependencies": {
+    "@repo/config": "workspace:*",
+    "@types/react": "^19.0.0",
+    "nativewind": "^4.2.0",
+    "react": "~19.1.0",
+    "react-native": "~0.81.0",
+    "react-native-reanimated": "^3.0.0",
+    "react-native-safe-area-context": "^5.0.0",
+    "react-native-svg": "^15.0.0",
+    "lucide-react-native": "^0.500.0",
+    "typescript": "~5.8.0"
+  }
+}

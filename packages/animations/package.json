@@ -1,0 +1,24 @@
+{
+  "name": "@repo/animations",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./*": "./src/*.ts"
+  },
+  "scripts": {
+    "check-types": "tsc --noEmit",
+    "lint": "biome check .",
+    "lint:fix": "biome check --write .",
+    "clean": "rm -rf dist .turbo"
+  },
+  "peerDependencies": {
+    "react-native-reanimated": "^3.0.0"
+  },
+  "devDependencies": {
+    "@repo/config": "workspace:*",
+    "react-native-reanimated": "^3.0.0",
+    "typescript": "~5.8.0"
+  }
+}

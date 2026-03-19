@@ -1,0 +1,1 @@
+export { requestNotificationPermissions } from "./permissions";

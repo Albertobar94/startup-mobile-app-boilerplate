@@ -1,0 +1,9 @@
+import type React from "react";
+
+export default function Loading(): React.ReactElement {
+  return (
+    <div className="flex min-h-[60vh] items-center justify-center">
+      <div className="h-8 w-8 animate-spin rounded-full border-4 border-gray-200 border-t-blue-600" />
+    </div>
+  );
+}
