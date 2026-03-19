@@ -19,7 +19,7 @@
   "dependencies": {
     "@expo/vector-icons": "^14.0.0",
     "@hookform/resolvers": "^5.0.0",
-    "@react-navigation/native": "^7.0.0",
+    "@react-navigation/native": "^7.1.34",
     "@repo/animations": "workspace:*",
     "@repo/api": "workspace:*",
     "@repo/types": "workspace:*",
