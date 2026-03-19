@@ -14,11 +14,11 @@
     "clean": "rm -rf dist .turbo"
   },
   "peerDependencies": {
-    "react-native-reanimated": "^3.0.0"
+    "react-native-reanimated": "^4.2.2"
   },
   "devDependencies": {
     "@repo/config": "workspace:*",
-    "react-native-reanimated": "^3.0.0",
+    "react-native-reanimated": "^4.2.2",
     "typescript": "~5.8.0"
   }
 }
