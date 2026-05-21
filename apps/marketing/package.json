@@ -18,15 +18,15 @@
     "@repo/types": "workspace:*",
     "@repo/utils": "workspace:*",
     "next": "^15.0.0",
-    "react": "~19.1.0",
-    "react-dom": "~19.1.0",
+    "react": "~19.2.6",
+    "react-dom": "~19.2.6",
     "remark-gfm": "^4.0.0"
   },
   "devDependencies": {
     "@repo/config": "workspace:*",
     "@tailwindcss/postcss": "^4.0.0",
     "@types/mdx": "^2.0.0",
-    "@types/react": "^19.0.0",
+    "@types/react": "^19.2.15",
     "@types/react-dom": "^19.0.0",
     "postcss": "^8.0.0",
     "tailwindcss": "^4.0.0",
